@@ -1,0 +1,14 @@
+$ smbclient -L 127.0.0.1 -U admin
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	lab             Disk      
+	IPC$            IPC       IPC Service (Servidor de laboratorio)
+SMB1 disabled -- no workgroup available
+
+$ smbclient //127.0.0.1/lab -U admin -c ls
+  .                                   D        0  Wed Dec 16 16:37:07 2026
+  ..                                  D        0  Wed Dec 16 16:37:07 2026
+  leiame.txt                          N       32  Wed Dec 16 16:37:07 2026
+
+		524288 blocks of size 1024. 519560 blocks available
