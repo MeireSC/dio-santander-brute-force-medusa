@@ -1,0 +1,10 @@
+admin
+administrator
+user
+usuario
+test
+teste
+guest
+root
+msfadmin
+service
